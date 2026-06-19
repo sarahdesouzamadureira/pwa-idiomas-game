@@ -1,0 +1,149 @@
+/* BODY */
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI",
+               Roboto, Arial, "Noto Sans", sans-serif;
+
+  background: radial-gradient(circle at top, #1a1440, #0b1020 70%);
+  color: white;
+}
+
+/* CENTRALIZAÇÃO */
+.app {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+/* CARD PRINCIPAL */
+.card {
+  width: 100%;
+  max-width: 520px;
+
+  background: rgba(18, 22, 38, 0.85);
+  backdrop-filter: blur(18px);
+
+  border-radius: 28px;
+  padding: 48px 40px;
+
+  border: 1px solid rgba(255,255,255,0.06);
+
+  box-shadow:
+    0 30px 90px rgba(0,0,0,0.7),
+    0 0 50px rgba(168,85,247,0.08);
+
+  text-align: center;
+}
+
+/* HEADER (MENU) */
+.header h1 {
+  margin-bottom: 24px;
+  padding-top: 4px;
+}
+
+/* SUBTITLE */
+.subtitle {
+  margin-bottom: 30px;
+}
+
+/* LISTA DE IDIOMAS */
+.languages {
+  margin-top: 38px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* BOTÕES */
+.lang {
+  padding: 16px;
+
+  border-radius: 16px;
+
+  border: 1px solid rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.04);
+
+  color: white;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+
+  position: relative;
+}
+
+/* HOVER */
+.lang:hover {
+  transform: translateY(-3px);
+
+  background: rgba(255,255,255,0.08);
+
+  border-color: rgba(168,85,247,0.4);
+
+  box-shadow: 0 10px 30px rgba(168,85,247,0.2);
+}
+
+/* SHINE EFFECT */
+.shine::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -130%;
+  width: 60%;
+  height: 100%;
+
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255,255,255,0.15),
+    transparent
+  );
+
+  transform: skewX(-20deg);
+}
+
+.shine:hover::after {
+  animation: shine 0.7s ease;
+}
+
+@keyframes shine {
+  from { left: -130%; }
+  to { left: 200%; }
+}
+
+/* LESSON LIST */
+.lesson-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+  margin-top: 20px;
+}
+
+/* BACK BUTTON (SIMPLES, SEM HEADER COMPLEXO) */
+.back {
+  margin-top: 35px;
+
+  background: transparent;
+  border: none;
+
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  padding: 6px 10px;
+  border-radius: 10px;
+
+  transition: 0.2s ease;
+}
+
+.back:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
